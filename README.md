@@ -1,7 +1,7 @@
 # Detecting Obfuscated SQL Injection Attacks Using Machine Learning with MongoDB-Based Attack Logging
 
 Dataset: Modified_SQL_Dataset.csv (columns Query, Label) from
-https://www.kaggle.com/datasets/sajid576/sql-injection-dataset (check its licence before sharing).
+https://www.kaggle.com/datasets/sajid576/sql-injection-dataset
 
 ## Files
 - `study.py`: cleaning, disguises, training, evaluation and MongoDB tests
