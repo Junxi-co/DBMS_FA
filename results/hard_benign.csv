@@ -1,0 +1,9 @@
+,,false_positives,false_positives,fpr,fpr
+,,mean,std,mean,std
+model,pipeline,,,,
+logistic,raw,6.0,0.0,0.15,0.0
+logistic,normalised,3.0,0.0,0.075,0.0
+logistic,improved,3.0,0.0,0.075,0.0
+forest,raw,13.0,0.7071067811865475,0.325,0.017677669529663688
+forest,normalised,8.8,1.4832396974191326,0.22000000000000003,0.03708099243547833
+forest,improved,8.8,1.4832396974191326,0.22000000000000003,0.03708099243547833

@@ -1,0 +1,8 @@
+user,operation,allowed,expected
+no login,read,False,False
+log_reader,read,True,True
+log_reader,insert,False,False
+log_reader,delete,False,False
+log_writer,read,False,False
+log_writer,insert,True,True
+log_writer,delete,False,False

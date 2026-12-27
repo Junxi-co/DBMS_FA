@@ -1,0 +1,6 @@
+test,rejected
+score above 1,True
+unknown label,True
+unknown model,True
+wrong type,True
+duplicate alert,True
