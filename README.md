@@ -3,8 +3,6 @@
 Dataset: Modified_SQL_Dataset.csv (columns Query, Label) from
 https://www.kaggle.com/datasets/sajid576/sql-injection-dataset (check its licence before sharing).
 
-Place `Modified_SQL_Dataset.csv` in this folder. It is not included in the repository.
-
 ## Files
 - `study.py`: cleaning, disguises, training, evaluation and MongoDB tests
 - `plot.py`: charts
@@ -46,4 +44,3 @@ Running the scripts overwrites the files in results/. Drop --mongo to run withou
 ## Outputs
 `study.py` rewrites the classifier results; with `--mongo` it also rewrites the database results.
 `plot.py` redraws the charts and `security.py` rewrites the access control results.
-Report only numbers from your own run.
